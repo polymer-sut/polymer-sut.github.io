@@ -1,9 +1,10 @@
 /* Layout: sticky nav, chain-motif hero, alternating bands; content max 1120px */
+@import url('https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap');
 :root{
   --bg:#f6f7f8; --surface:#ffffff; --ink:#15212b; --muted:#5a6873; --line:#dde3e7;
   --accent:#e06a12; --accent-ink:#ffffff; --deep:#0f2b51; --deep-ink:#eef3f6; --tint:#fdf1e7;
-  --display:"Bai Jamjuree","IBM Plex Sans Thai",system-ui,sans-serif;
-  --body:"IBM Plex Sans Thai",system-ui,sans-serif;
+  --display:"Prompt",system-ui,sans-serif;
+  --body:"Prompt",system-ui,sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
